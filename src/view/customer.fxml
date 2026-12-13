@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="408.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.customerController">
+   <children>
+      <TextField fx:id="txtName" layoutX="14.0" layoutY="112.0" promptText="name" style="-fx-background-radius: 15;" />
+      <TextField fx:id="txtCity" layoutX="191.0" layoutY="112.0" promptText="city" style="-fx-background-radius: 15;" />
+      <Button layoutX="501.0" layoutY="111.0" mnemonicParsing="false" onAction="#addDataOnAction" prefHeight="26.0" prefWidth="75.0" style="-fx-background-color: #091C0E; -fx-background-radius: 10;" text="Add" textFill="WHITE">
+         <font>
+            <Font name="System Bold" size="15.0" />
+         </font>
+      </Button>
+      <Pane prefHeight="94.0" prefWidth="600.0" style="-fx-background-color: A34C3C;">
+         <children>
+            <Label layoutX="191.0" layoutY="28.0" prefHeight="39.0" prefWidth="219.0" text="INFORMATION" textFill="WHITE">
+               <font>
+                  <Font name="System Bold" size="32.0" />
+               </font>
+            </Label>
+         </children>
+      </Pane>
+      <TableView fx:id="tblCustomerData" layoutX="14.0" layoutY="162.0" prefHeight="200.0" prefWidth="564.0">
+        <columns>
+          <TableColumn fx:id="tblViewName" prefWidth="282.0" text="Name" />
+          <TableColumn fx:id="tblViewCity" prefWidth="281.0" text="City" />
+        </columns>
+      </TableView>
+      <Button layoutX="259.0" layoutY="372.0" mnemonicParsing="false" onAction="#loadDataOnAction" prefHeight="26.0" prefWidth="75.0" style="-fx-background-color: #70700A; -fx-background-radius: 10;" text="Load" textFill="WHITE">
+         <font>
+            <Font name="System Bold" size="15.0" />
+         </font>
+      </Button>
+   </children>
+</AnchorPane>
